@@ -32,3 +32,9 @@ and Molekula. V9938 from the ESE
 MSX-System (t.hara) via MiSTer.
 Mapper database from the openMSX
 Software Database.
+
+Analogizer support including SNAC
+PS/2 Keyboard added by @RndMnkIII.
+Check Analogizer wiki for more info:
+https://github.com/RndMnkIII/Analogizer/wiki
+
